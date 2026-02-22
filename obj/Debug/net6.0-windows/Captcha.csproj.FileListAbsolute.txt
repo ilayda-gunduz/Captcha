@@ -1,0 +1,17 @@
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\bin\Debug\net6.0-windows\Captcha.exe
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\bin\Debug\net6.0-windows\Captcha.deps.json
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\bin\Debug\net6.0-windows\Captcha.runtimeconfig.json
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\bin\Debug\net6.0-windows\Captcha.dll
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\bin\Debug\net6.0-windows\Captcha.pdb
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.csproj.AssemblyReference.cache
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.Form1.resources
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.csproj.GenerateResource.cache
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.AssemblyInfoInputs.cache
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.AssemblyInfo.cs
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.csproj.CoreCompileInputs.cache
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.dll
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\refint\Captcha.dll
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.pdb
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\Captcha.genruntimeconfig.cache
+C:\Users\ilayda\Desktop\Udemy Projeler\Captcha\obj\Debug\net6.0-windows\ref\Captcha.dll
